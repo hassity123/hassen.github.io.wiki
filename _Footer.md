@@ -1,0 +1,3 @@
+The KIST Robotics Institute is an international leader in the field of robotics research . It is world's [top](https://www.google.com/url?q=https%3A%2F%2Feng.kist.re.kr%2Fkist_eng%2F%3Fstate%3Dview%26sub_num%3D417%26searchKind%3D%26searchWord%3D%26v_pagesize%3D10%26v_page%3D1%26idx%3D1393%26seqNo%3D3%26reportMediaTypeCode%3D&sa=D&sntz=1&usg=AOvVaw2FX-3sF0aOT74yt47PVgo4) Robotics research center with excessive resources and experienced sharp scientists to cultivate global leaders in robotics research .
+
+Researchers in KIST developed intelligent robots ranging from industrial to humanoid and aerial including MAHRU the humanoid.
